@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-USER = "stephen-guan-researcher"
+USER = "xinyu-guan"
 
 
 def read_public(url):
