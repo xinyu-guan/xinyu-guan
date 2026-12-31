@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="606" viewBox="0 0 1040 606" role="img"><title>stephen-guan-researcher · public activity through 2026-12-31</title><desc>42 contributions on the public calendar. 9 public non-fork repositories with 9 stars. Each classified repository counts once, by primary language.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="606" viewBox="0 0 1040 606" role="img"><title>stephen-guan-researcher · public activity through 2026-12-31</title><desc>43 contributions on the public calendar. 9 public non-fork repositories with 9 stars. Each classified repository counts once, by primary language.</desc>
 <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5ce9d2" stop-opacity=".36"/><stop offset="1" stop-color="#4199ec" stop-opacity=".04"/></linearGradient><clipPath id="grid"><rect x="42" y="443" width="956" height="136"/></clipPath></defs>
 <rect width="1040" height="606" rx="21" fill="#0e1931"/>
 <path d="M522 27V162M36 187H1004M36 390H1004" stroke="#273959" stroke-width="1.5"/>
 <g font-family="Helvetica Neue,Arial,sans-serif">
 <text x="42" y="47" font-size="23" text-anchor="start" font-weight="700" fill="#f1f6ff">GitHub stats</text>
 <text x="484" y="46" font-size="16" text-anchor="end" font-weight="400" fill="#a7b7d5">31 Dec 2026</text>
-<text x="42" y="111" font-size="40" text-anchor="start" font-weight="700" fill="#6bf3cb">42</text>
+<text x="42" y="111" font-size="40" text-anchor="start" font-weight="700" fill="#6bf3cb">43</text>
 <text x="42" y="140" font-size="18" text-anchor="start" font-weight="500" fill="#f1f6ff">Contributions¹</text>
 <text x="235" y="111" font-size="40" text-anchor="start" font-weight="700" fill="#bea3ff">9</text>
 <text x="235" y="140" font-size="18" text-anchor="start" font-weight="500" fill="#f1f6ff">Public repos²</text>
@@ -14,25 +14,25 @@
 <text x="42" y="168" font-size="15" text-anchor="start" font-weight="400" fill="#a7b7d5">¹ Past year   ·   ² Excludes forks</text>
 <text x="558" y="47" font-size="23" text-anchor="start" font-weight="700" fill="#f1f6ff">Languages</text>
 <text x="996" y="46" font-size="16" text-anchor="end" font-weight="400" fill="#a7b7d5">By repository count</text>
-<circle cx="610" cy="115" r="41" fill="none" stroke="#77c6ff" stroke-width="17" stroke-dasharray="151.57 257.61" transform="rotate(-90.00 610 115)"/>
+<circle cx="610" cy="115" r="41" fill="none" stroke="#77c6ff" stroke-width="17" stroke-dasharray="168.74 257.61" transform="rotate(-90.00 610 115)"/>
 <circle cx="693" cy="82" r="5" fill="#77c6ff"/>
 <text x="708" y="88" font-size="17" text-anchor="start" font-weight="500" fill="#f1f6ff">Python</text>
-<text x="996" y="88" font-size="18" text-anchor="end" font-weight="600" fill="#77c6ff">60%</text>
-<circle cx="610" cy="115" r="41" fill="none" stroke="#ffde80" stroke-width="17" stroke-dasharray="48.52 257.61" transform="rotate(126.00 610 115)"/>
+<text x="996" y="88" font-size="18" text-anchor="end" font-weight="600" fill="#77c6ff">67%</text>
+<circle cx="610" cy="115" r="41" fill="none" stroke="#ffde80" stroke-width="17" stroke-dasharray="39.94 257.61" transform="rotate(150.00 610 115)"/>
 <circle cx="693" cy="113" r="5" fill="#ffde80"/>
 <text x="708" y="119" font-size="17" text-anchor="start" font-weight="500" fill="#f1f6ff">JavaScript</text>
-<text x="996" y="119" font-size="18" text-anchor="end" font-weight="600" fill="#ffde80">20%</text>
-<circle cx="610" cy="115" r="41" fill="none" stroke="#ffa878" stroke-width="17" stroke-dasharray="48.52 257.61" transform="rotate(198.00 610 115)"/>
+<text x="996" y="119" font-size="18" text-anchor="end" font-weight="600" fill="#ffde80">17%</text>
+<circle cx="610" cy="115" r="41" fill="none" stroke="#ffa878" stroke-width="17" stroke-dasharray="39.94 257.61" transform="rotate(210.00 610 115)"/>
 <circle cx="693" cy="144" r="5" fill="#ffa878"/>
 <text x="708" y="150" font-size="17" text-anchor="start" font-weight="500" fill="#f1f6ff">Jupyter Notebook</text>
-<text x="996" y="150" font-size="18" text-anchor="end" font-weight="600" fill="#ffa878">20%</text>
+<text x="996" y="150" font-size="18" text-anchor="end" font-weight="600" fill="#ffa878">17%</text>
 <text x="42" y="225" font-size="22" text-anchor="start" font-weight="600" fill="#f1f6ff">Monthly contributions</text>
 <text x="996" y="224" font-size="16" text-anchor="end" font-weight="400" fill="#a7b7d5">Last 12 months</text>
 <path d="M54 264H986" fill="none" stroke="#253859" stroke-dasharray="4 6"/>
 <path d="M54 300H986" fill="none" stroke="#253859" stroke-dasharray="4 6"/>
 <path d="M54 336H986" fill="none" stroke="#253859" stroke-dasharray="4 6"/>
-<path d="M58 335 L142 335 L226 311 L310 335 L394 332 L478 326 L562 335 L646 335 L730 323 L814 335 L898 259 L982 332V340H58Z" fill="url(#area)"/>
-<path d="M58 335 L142 335 L226 311 L310 335 L394 332 L478 326 L562 335 L646 335 L730 323 L814 335 L898 259 L982 332" fill="none" stroke="#6bf3cb" stroke-linejoin="round" stroke-width="3.5" pathLength="1"><animate attributeName="stroke-dasharray" values="0 1;1 0;1 0" keyTimes="0;0.16;1" dur="16s" repeatCount="indefinite"/></path>
+<path d="M58 335 L142 335 L226 311 L310 335 L394 332 L478 326 L562 335 L646 335 L730 323 L814 335 L898 259 L982 329V340H58Z" fill="url(#area)"/>
+<path d="M58 335 L142 335 L226 311 L310 335 L394 332 L478 326 L562 335 L646 335 L730 323 L814 335 L898 259 L982 329" fill="none" stroke="#6bf3cb" stroke-linejoin="round" stroke-width="3.5" pathLength="1"><animate attributeName="stroke-dasharray" values="0 1;1 0;1 0" keyTimes="0;0.16;1" dur="16s" repeatCount="indefinite"/></path>
 <circle cx="58" cy="335" r="5" fill="#0e1931" stroke="#6bf3cb" stroke-width="3"/>
 <text x="58" y="367" font-size="16.5" text-anchor="middle" font-weight="400" fill="#a7b7d5">Jan</text>
 <circle cx="142" cy="335" r="5" fill="#0e1931" stroke="#6bf3cb" stroke-width="3"/>
@@ -60,9 +60,9 @@
 <circle cx="898" cy="259" r="5" fill="#0e1931" stroke="#6bf3cb" stroke-width="3"/>
 <text x="898" y="367" font-size="16.5" text-anchor="middle" font-weight="400" fill="#a7b7d5">Nov</text>
 <text x="898" y="246" font-size="17" text-anchor="middle" font-weight="600" fill="#6bf3cb">25</text>
-<circle cx="982" cy="332" r="5" fill="#0e1931" stroke="#6bf3cb" stroke-width="3"/>
+<circle cx="982" cy="329" r="5" fill="#0e1931" stroke="#6bf3cb" stroke-width="3"/>
 <text x="982" y="367" font-size="16.5" text-anchor="middle" font-weight="400" fill="#a7b7d5">Dec</text>
-<text x="982" y="319" font-size="17" text-anchor="middle" font-weight="600" fill="#6bf3cb">1</text>
+<text x="982" y="316" font-size="17" text-anchor="middle" font-weight="600" fill="#6bf3cb">2</text>
 <text x="42" y="429" font-size="22" text-anchor="start" font-weight="600" fill="#f1f6ff">Contribution snake</text>
 <text x="807" y="427" font-size="15.5" text-anchor="start" font-weight="400" fill="#a7b7d5">Less</text>
 <rect x="851" y="414" width="14" height="14" rx="2" fill="#21304b"/>
