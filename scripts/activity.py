@@ -189,7 +189,7 @@ def draw(days, total, repo_count, stars, langs):
         text(x,140,label,18,text_main,500)
     text(42,168,'¹ Past year   ·   ² Excludes forks',15)
     text(558,47,'Languages',23,text_main,700)
-    text(996,46,'By repository count',16,gray,400,'end')
+    text(996,46,'Primary language per repo',16,gray,400,'end')
     # Each repository with a detected primary language has exactly one vote.
     pairs = sorted(langs.items(), key=lambda t:(-t[1],t[0]))
     if len(pairs)>4:
@@ -208,7 +208,7 @@ def draw(days, total, repo_count, stars, langs):
         y=88+(3-len(pairs))*5+i*(31 if len(pairs)<4 else 24)
         t.append(f'<circle cx="693" cy="{y-6}" r="5" fill="{color}"/>')
         text(708,y,name,17,text_main,500)
-        text(996,y,f'{ratio:.0%}',18,color,600,'end')
+        text(996,y,f'{num} of {denom}',18,color,600,'end')
     text(42,225,'Monthly contributions',22,text_main,600)
     months=[divmod(end.year*12+end.month-1-i,12) for i in range(11,-1,-1)]
     counts=[sum(n for day,(n,_) in days.items() if (day.year,day.month-1)==ym) for ym in months]

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="16" viewBox="0 0 1040 16">
+<defs>
+  <linearGradient id="night"><stop stop-color="#6ee9bd"/><stop offset=".33" stop-color="#4bbbec"/><stop offset=".65" stop-color="#a287f7"/><stop offset="1" stop-color="#f98e94"/></linearGradient>
+  <linearGradient id="trail"><stop stop-color="#d9f7ff" stop-opacity="0"/><stop offset="1" stop-color="#fffdfa"/></linearGradient>
+</defs>
+<rect fill="url(#night)" y="6" width="1040" height="4" rx="2"/>
+<g transform="translate(706 0)">
+<animateTransform attributeName="transform" type="translate" values="-5 0;1180 0;1180 0" keyTimes="0;.83;1" dur="5.2s" repeatCount="indefinite"/>
+<path d="M-115 6H0v4h-115z" fill="url(#trail)"/>
+<path d="M0 0 2 5 9 8 2 11 0 16-2 11-9 8-2 5Z" fill="#8f8eed"/>
+<path d="M0 3 1 7 6 8 1 9 0 13-1 9-6 8-1 7Z" fill="#fff"/>
+</g>
+</svg>

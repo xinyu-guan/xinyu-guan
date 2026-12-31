@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="28" viewBox="0 0 86 28" role="img">
+<title>ORCID</title>
+<rect width="86" height="28" rx="6" fill="#c2e886"/>
+<g transform="translate(9 5)" fill="none" stroke="#102040" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx="9" cy="9" r="8" fill="#102040" stroke="none"/><path stroke="#c2e886" stroke-width="1.45" d="M5.4 7.2v5.1m0-7.4v.1M8.5 5.2h1.6a3.6 3.6 0 1 1 0 7.2H8.5z"/></g>
+<text x="54.0" y="18.7" fill="#102040" font-family="Helvetica Neue,Arial,sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle">ORCID</text>
+</svg>
