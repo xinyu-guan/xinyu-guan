@@ -1,0 +1,41 @@
+name: Refresh profile graphics
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/activity.py'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Read the public profile and render the SVG
+        run: python3 scripts/activity.py "$RUNNER_TEMP/activity.svg"
+      - name: Publish changed graphics to the profile-assets branch
+        run: |
+          set -eu
+          git fetch --depth=1 origin refs/heads/profile-assets
+          git worktree add --detach "$RUNNER_TEMP/graphics" FETCH_HEAD
+          cd "$RUNNER_TEMP/graphics"
+          cp "$RUNNER_TEMP/activity.svg" assets/activity.svg
+          git add -- assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the public GitHub activity graphic"
+          git push origin HEAD:refs/heads/profile-assets
